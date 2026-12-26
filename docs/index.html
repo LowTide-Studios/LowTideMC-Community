@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="LowTideMC community: player help, showcases, events and ideas. Join the community forum and find server connection information.">
+<meta name="theme-color" content="#0b1b27">
+<title>LowTideMC · Community</title>
+<link rel="stylesheet" href="style.css">
+<script src="server-status.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<header class="topbar">
+  <div class="wrap topbar-inner">
+    <a class="brand" href="./" aria-label="LowTideMC community home"><span class="mark" aria-hidden="true">LT</span> LowTideMC</a>
+    <nav aria-label="Primary navigation"><a href="#server">Server</a><a href="#community">Community</a><a href="#getting-started">Getting started</a></nav>
+  </div>
+</header>
+<main class="wrap" id="main">
+  <section class="hero" aria-labelledby="title">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="indicator" aria-hidden="true"></span> LOWTIDE STUDIOS / MINECRAFT COMMUNITY</p>
+      <h1 id="title">Make your mark.<br><em>Find your crew.</em></h1>
+      <p>Welcome to the LowTideMC community. Share what you build, meet fellow players and help shape our next adventures.</p>
+      <div class="actions"><a class="button primary" href="https://github.com/LowTide-Studios/LowTideMC-Community/discussions">Join the community <span aria-hidden="true">↗</span></a><a class="button secondary" href="#server">Server information <span aria-hidden="true">↓</span></a></div>
+      <p class="small">The forum is free to browse. Sign in to GitHub to participate.</p>
+    </div>
+    <div class="art" aria-hidden="true">
+      <svg viewBox="0 0 400 290" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs><linearGradient id="sky" x1="0" x2="0" y1="0" y2="290" gradientUnits="userSpaceOnUse"><stop stop-color="#132d42"/><stop offset="1" stop-color="#367c79"/></linearGradient></defs>
+        <rect width="400" height="290" rx="15" fill="url(#sky)"/>
+        <circle cx="305" cy="55" r="27" fill="#e8dba1"/>
+        <path d="M0 146H43V122H79V146H111V113H151V90H193V132H239V148H286V125H333V154H400V164H0Z" fill="#183a4b"/>
+        <path d="M0 187H35V159H84V187H116V153H156V172H199V157H235V189H281V166H326V181H400V290H0Z" fill="#2f6d60"/>
+        <path d="M0 204H400V290H0Z" fill="#163d4b"/>
+        <path d="M14 221H74M90 221H140M286 233H381M160 249H231M25 270H80M264 267H325" stroke="#5aa19c" stroke-width="3" stroke-linecap="square" opacity=".5"/>
+        <path d="M125 159L211 114L281 150L195 196Z" fill="#b2ac69"/><path d="M125 159V186L195 225V196Z" fill="#765b3d"/><path d="M195 196L281 150V177L195 225Z" fill="#5d4735"/>
+        <path d="M136 155L210 116L270 147L195 187Z" fill="#6c9c66"/><path d="M185 143L210 130L236 143L210 157Z" fill="#8cbf83"/>
+        <path d="M211 139V84M211 84L240 97L211 111" stroke="#d5b37d" stroke-width="4"/><path d="M213 85L242 98L213 112Z" fill="#61d5bc"/>
+        <rect x="19" y="21" width="362" height="248" rx="9" stroke="#c7f5e43a" stroke-dasharray="4 5"/>
+      </svg>
+      <div class="art-caption"><span class="indicator"></span> COMMUNITY HARBOR</div>
+    </div>
+  </section>
+  <section class="section" id="server" aria-labelledby="server-title">
+    <div class="section-heading"><div><p class="eyebrow">01 / PLAY</p><h2 id="server-title">Server information</h2><p>Check the owner-verified connection details before opening Minecraft.</p></div></div>
+    <div class="server-grid">
+      <article class="card server-card">
+        <p class="eyebrow">SERVER AVAILABILITY</p>
+        <div class="status" data-tone="unknown" role="status" aria-live="polite"><span class="indicator" aria-hidden="true"></span><strong id="status-label">Not verified</strong></div>
+        <p id="status-detail">An up-to-date server snapshot has not been published. Ask the community before connecting.</p>
+        <div class="facts"><div><span>Edition</span><strong id="edition">Not confirmed</strong></div><div><span>Version</span><strong id="version">Not confirmed</strong></div></div>
+      </article>
+      <article class="card server-card">
+        <p class="eyebrow">CONNECT</p>
+        <h3>Multiplayer address</h3>
+        <code id="server-address">Not published</code>
+        <button type="button" class="button secondary" id="copy-address" hidden>Copy server address</button>
+        <p id="address-feedback" aria-live="polite">Server address appears here when confirmed by the owner.</p>
+        <a class="inline-link" href="https://github.com/LowTide-Studios/LowTideMC-Community/discussions">Check announcements <span aria-hidden="true">↗</span></a>
+      </article>
+    </div>
+  </section>
+  <section class="section" id="community" aria-labelledby="community-title">
+    <p class="eyebrow">02 / CONNECT</p><h2 id="community-title">Find your corner.</h2>
+    <p class="section-intro">Choose a topic to explore. All topic cards lead to the official community forum.</p>
+    <div class="filterbar" hidden><label for="topic-filter">Find a topic</label><input id="topic-filter" type="search" placeholder="Search help, builds or events" autocomplete="off" maxlength="64"><p id="filter-summary" aria-live="polite"></p></div>
+    <div class="topics" id="topics">
+      <article class="card topic" data-keywords="announcements server news updates"><span class="topic-icon" aria-hidden="true">✦</span><h3>Announcements</h3><p>Follow community updates and important notices.</p><a class="inline-link" href="https://github.com/LowTide-Studios/LowTideMC-Community/discussions">Open forum <span aria-hidden="true">↗</span></a></article>
+      <article class="card topic" data-keywords="general chat players community"><span class="topic-icon" aria-hidden="true">◎</span><h3>General chat</h3><p>Meet other players and talk about the world.</p><a class="inline-link" href="https://github.com/LowTide-Studios/LowTideMC-Community/discussions">Open forum <span aria-hidden="true">↗</span></a></article>
+      <article class="card topic" data-keywords="player help question support faq"><span class="topic-icon" aria-hidden="true">?</span><h3>Player help</h3><p>Ask for help or share what you have learned.</p><a class="inline-link" href="https://github.com/LowTide-Studios/LowTideMC-Community/discussions">Open forum <span aria-hidden="true">↗</span></a></article>
+      <article class="card topic" data-keywords="showcase screenshots builds creations"><span class="topic-icon" aria-hidden="true">▦</span><h3>Build showcases</h3><p>Share screenshots and projects with the crew.</p><a class="inline-link" href="https://github.com/LowTide-Studios/LowTideMC-Community/discussions">Open forum <span aria-hidden="true">↗</span></a></article>
+      <article class="card topic" data-keywords="events activities minigames polls"><span class="topic-icon" aria-hidden="true">◷</span><h3>Events and polls</h3><p>Discuss ideas for events and future minigames.</p><a class="inline-link" href="https://github.com/LowTide-Studios/LowTideMC-Community/discussions">Open forum <span aria-hidden="true">↗</span></a></article>
+      <article class="card topic" data-keywords="ideas feedback suggestions features"><span class="topic-icon" aria-hidden="true">＋</span><h3>Ideas and feedback</h3><p>Help improve the community with your suggestions.</p><a class="inline-link" href="https://github.com/LowTide-Studios/LowTideMC-Community/discussions">Open forum <span aria-hidden="true">↗</span></a></article>
+    </div>
+    <p id="no-topics" class="small" hidden>No topics match. Clear your search to see the full directory.</p>
+  </section>
+  <section class="section" id="getting-started" aria-labelledby="start-title">
+    <p class="eyebrow">03 / GET STARTED</p><h2 id="start-title">Set sail in three steps.</h2>
+    <div class="steps"><article class="card"><span class="eyebrow">STEP 01</span><h3>Check the details</h3><p>Find the supported edition, version and public multiplayer address when available.</p></article><article class="card"><span class="eyebrow">STEP 02</span><h3>Open Minecraft</h3><p>For Java Edition, use Multiplayer, Add Server, then enter the verified public address. Other editions use their own connection process.</p></article><article class="card"><span class="eyebrow">STEP 03</span><h3>Meet the crew</h3><p>Read announcements and community guidance before playing, and ask for help if anything is unclear.</p></article></div>
+    <div class="notice"><strong>Keep your account safe.</strong><p>Never post your passwords, authentication codes, wallet details or private connection settings in a public discussion. Server features and rewards should be verified before they are advertised.</p></div>
+  </section>
+</main>
+<footer class="footer"><div class="wrap"><span>LowTideMC · LowTide Studios</span><nav aria-label="Footer"><a href="https://github.com/LowTide-Studios/LowTideMC-Community">Source on GitHub</a><a href="https://github.com/LowTide-Studios/LowTideMC-Community/issues">Website feedback</a></nav></div></footer>
+</body>
+</html>
